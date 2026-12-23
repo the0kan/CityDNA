@@ -100,6 +100,16 @@ test("all languages define the same messages and six metric labels", () => {
   }
 });
 
+test("atlas counts follow the number of matching cities and neighbourhoods independently", () => {
+  const source = fs.readFileSync(path.join(__dirname, "locales.js"), "utf8");
+  const counts = runInNewContext(source + "\n;atlasCounts");
+  assert.equal(counts("en", 1, 3), "1 city · 3 neighbourhoods");
+  assert.equal(counts("en", 1, 1), "1 city · 1 neighbourhood");
+  assert.equal(counts("en", 0, 0), "0 cities · 0 neighbourhoods");
+  assert.equal(counts("pl", 2, 5), "2 miasta · 5 dzielnic");
+  assert.equal(counts("tr", 1, 3), "1 şehir · 3 mahalle");
+});
+
 test("Mapillary starts reference known neighbourhoods and preserve image IDs as strings", () => {
   const source = fs.readFileSync(path.join(__dirname, "data/streets.js"), "utf8");
   const images = runInNewContext(source + "\n;streetImages");

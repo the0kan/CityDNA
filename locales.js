@@ -10,6 +10,23 @@ const languages = {
   pt: "Português",
   id: "Bahasa Indonesia",
 };
+function atlasCounts(code, cities, areas) {
+  const rules = new Intl.PluralRules(code);
+  const forms = {
+    en: { one: ["city", "neighbourhood"] },
+    pl: { one: ["miasto", "dzielnica"], few: ["miasta", "dzielnice"] },
+    fr: { one: ["ville", "quartier"] },
+    es: { one: ["ciudad", "barrio"] },
+    pt: { one: ["cidade", "bairro"] },
+    hi: { one: ["शहर", "इलाका"] },
+  };
+  const label = (n, index, key) => {
+    const noun = forms[code]?.[rules.select(n)]?.[index] ?? messages[code][key];
+    return n.toLocaleString(code) + " " + noun;
+  };
+  return label(cities, 0, "cities") + " · " + label(areas, 1, "areas");
+}
+
 const messages = {
   tr: {
     nextStreet: "Başka sokak",

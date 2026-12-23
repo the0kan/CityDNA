@@ -472,7 +472,7 @@ function render(keepWalk = false) {
   }
   app.innerHTML = atlas
     ? `<div class="heading"><h1>${t("atlas")}</h1>
-    <span>${cityCount} ${t("cities")} · ${catalog.length} ${t("areas")}</span></div>
+    <span></span></div>
     <div class="atlas-tools">${searchBox()}<select aria-label="${t("country")}" id="region">
     <option value="">${t("countries")}</option>
     ${[...new Map(catalog.map((p) => [p.country, country(p)]))]
@@ -515,8 +515,8 @@ function showPlaces(query) {
   });
   if (atlas) {
     atlasSearch = query;
-    document.querySelector(".heading span").textContent =
-      new Set(places.map((p) => p.city)).size + " " + t("cities") + " · " + places.length + " " + t("areas");
+    const cities = new Set(places.map((p) => p.city)).size;
+    document.querySelector(".heading span").textContent = atlasCounts(language, cities, places.length);
     places.sort((a, b) => a.city.localeCompare(b.city, language));
   }
   el.querySelectorAll("canvas").forEach((canvas) => visibleMaps.unobserve(canvas));
