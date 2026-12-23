@@ -51,7 +51,9 @@ let weights = [...defaults];
 let origin = catalog[0];
 let target = model.rank(origin, weights).find((r) => r.place.city !== origin.city).place;
 let zoom = 1;
-let language = "tr";
+// Demo links can suggest a first language without overwriting a visitor's choice.
+const suggestedLanguage = new URLSearchParams(location.search).get("lang");
+let language = Object.hasOwn(languages, suggestedLanguage) ? suggestedLanguage : "tr";
 try {
   const saved = localStorage.getItem("citydna.language");
   if (Object.hasOwn(languages, saved)) language = saved;

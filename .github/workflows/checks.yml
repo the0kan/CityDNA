@@ -1,6 +1,6 @@
 name: CityDNA checks
 
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 
 permissions:
   contents: read
@@ -22,3 +22,30 @@ jobs:
           python3 -m compileall -q tools
       - name: Check scores, catalogue, translations and drawing loader
         run: node --test
+      - name: Collect browser assets
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          mkdir _site
+          cp -R assets data fonts vendor _site/
+          cp index.html earth.html logo.svg *.css lucide-LICENSE.txt _site/
+          for file in *.js; do
+            [[ "$file" == *.test.js ]] || cp "$file" _site/
+          done
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    concurrency: github-pages
+    steps:
+      - name: Publish CityDNA
+        id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
