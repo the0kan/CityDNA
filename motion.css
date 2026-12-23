@@ -1,0 +1,732 @@
+/* Discovery and saved places */
+.showcase {
+  position: relative;
+}
+.floating-3d {
+  position: absolute;
+  right: 5%;
+  top: 9%;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 26px;
+  background: #fff;
+  color: var(--blue);
+  font:
+    700 16px DM,
+    sans-serif;
+  box-shadow:
+    0 6px 21px #1f446719,
+    0 1px 3px #1f44671c,
+    inset 0 0 0 1px #e5e9f1;
+}
+.floating-3d:hover {
+  background: #edf6ff;
+  transform: translateY(-3px);
+}
+.floating-3d::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid #006ddd75;
+  pointer-events: none;
+}
+.utilities button[data-action="saved"] {
+  position: relative;
+}
+.utilities .marked::after {
+  content: "";
+  background: #fc4557;
+  position: absolute;
+  right: -2px;
+  top: 10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #fff;
+}
+.utilities button[data-action="saved"] svg {
+  width: 20px;
+  height: 20px;
+}
+.hero-actions button[data-action="random"] {
+  gap: 9px;
+  min-height: 44px;
+}
+.mast nav {
+  gap: clamp(16px, 2.4vw, 36px);
+}
+.mast nav button[data-action="tour"] {
+  font-variant-numeric: tabular-nums;
+}
+.corner {
+  gap: 8px;
+  flex-direction: column-reverse;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+[data-action="favourite"][aria-pressed="true"] svg {
+  fill: #fc4557;
+  color: #fc4557;
+}
+.bookmarks > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-block: 12px;
+}
+.bookmarks > div + div {
+  border-top: 1px solid var(--line);
+}
+.bookmarks button:first-child {
+  flex: 1;
+  justify-content: flex-start;
+  gap: 14px;
+}
+.bookmarks button:not(:first-child) {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f5f5f7;
+  flex: none;
+}
+.bookmarks p {
+  margin: 16px 0 24px;
+}
+.commands button:first-child[data-action="tour"] {
+  color: var(--link);
+}
+.commands [data-action="method"] {
+  color: var(--muted);
+}
+.flyby,
+.studio {
+  isolation: isolate;
+  position: relative;
+  color: white;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 60% 48%, #254566 0%, #12243e 44%, #081425 82%);
+}
+.studio::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 43%, #fdfaf2 0%, #e0e8ef 51%, #abc6dd 102%);
+  opacity: 0;
+  transition: opacity 0.55s;
+  z-index: -1;
+}
+.studio[data-night="false"]::before {
+  opacity: 1;
+}
+.studio[data-night="false"] {
+  color: #102537;
+}
+.studio {
+  height: calc(100svh - 74px);
+  min-height: 490px;
+  max-height: 1400px;
+}
+.viewport {
+  position: absolute;
+  inset: 0;
+  outline-offset: -4px;
+  cursor: grab;
+  touch-action: none;
+}
+.viewport:active {
+  cursor: grabbing;
+}
+.viewport canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.viewport:empty::after {
+  content: "";
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #77a8cb;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.85s linear infinite;
+}
+.flyby {
+  height: clamp(315px, 30vw, 425px);
+  margin-top: 24px;
+  border-radius: 28px;
+}
+.flyby .viewport {
+  pointer-events: none;
+  touch-action: auto;
+}
+.flyby .viewport:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #081425 0%, #081425e6 25%, #08142500 64%);
+  pointer-events: none;
+}
+.fly-copy {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  width: 38%;
+}
+.fly-copy span,
+.tour-links,
+.dock,
+.azimuth,
+.tour-head,
+.tour-foot {
+  display: flex;
+  align-items: center;
+}
+.fly-copy span {
+  gap: 9px;
+  color: #c5ddf3;
+  letter-spacing: -0.02em;
+  font-weight: 550;
+}
+.fly-copy h2 {
+  font-size: clamp(34px, 4.1vw, 64px);
+  letter-spacing: -0.058em;
+  line-height: 1.04;
+  margin: 20px 0 28px;
+  text-wrap: balance;
+}
+.fly-copy button,
+.tour-links [data-action="compare"] {
+  background: white;
+  color: var(--coal);
+  padding: 0 22px;
+  min-height: 46px;
+  border-radius: 28px;
+  gap: 13px;
+  font-size: 15px;
+}
+.fly-copy button:hover {
+  background: #e2f0ff;
+  transform: translateY(-2px);
+}
+.flyby .flight {
+  position: absolute;
+  bottom: 22px;
+  right: 22px;
+}
+.tour-head,
+.tour-foot {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  justify-content: space-between;
+  pointer-events: none;
+  gap: 20px;
+}
+.tour-head {
+  top: 5%;
+  align-items: flex-start;
+}
+.tour-head button,
+.tour-foot button {
+  pointer-events: auto;
+}
+.tour-name {
+  max-width: 60%;
+}
+.tour-name h1 button {
+  font-size: clamp(35px, 4.3vw, 67px);
+  font-weight: 680;
+  letter-spacing: -0.05em;
+  line-height: 1.08;
+  gap: 14px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.tour-name span {
+  display: block;
+  font-size: 17px;
+  font-weight: 450;
+  margin-top: 8px;
+  opacity: 0.78;
+}
+.tour-links,
+.dock {
+  gap: 8px;
+}
+.tour-links button:not([data-action="compare"]),
+.dock,
+.flight {
+  border-radius: 48px;
+  color: white;
+  background: #182e46ab;
+  backdrop-filter: blur(19px);
+  box-shadow:
+    inset 0 0 0 1px #bde2fe38,
+    0 6px 20px #0001;
+}
+.tour-links button:not([data-action="compare"]),
+.dock button,
+.flight {
+  min-width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+.tour-links button:hover,
+.flight:hover,
+.dock button:hover {
+  background: #ffffff33;
+  color: inherit;
+}
+.tour-links button[data-action="compare"]:hover {
+  background: #e3efff;
+  color: #135ac0;
+}
+.studio[data-night="false"] .tour-links button:not([data-action="compare"]):hover {
+  background: #123050;
+}
+.tour-name button:hover {
+  color: inherit;
+  opacity: 0.76;
+}
+.tour-foot {
+  bottom: 4%;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+.azimuth {
+  gap: 10px;
+  font-size: 14px;
+}
+.tour-foot small {
+  justify-self: end;
+  text-align: right;
+  font-size: 13px;
+}
+.tour-foot small,
+.azimuth {
+  opacity: 0.83;
+}
+.dock {
+  padding: 6px;
+  gap: 2px;
+}
+.dock i {
+  width: 1px;
+  height: 20px;
+  background: #ffffff45;
+  margin: 0 7px;
+}
+.dock button:first-child {
+  background: white;
+  color: #11243b;
+}
+.dock button:first-child:hover {
+  background: #dceeff;
+}
+.failed3d .viewport {
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  text-align: center;
+}
+.failed3d .viewport canvas {
+  width: min(54vw, 43vh);
+  height: min(54vw, 43vh);
+  margin: 16px auto;
+}
+.failed3d .tour-foot {
+  display: none;
+}
+body[data-screen="tour"] footer {
+  margin-top: 16px !important;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(17px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes glow {
+  0%,
+  55% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  60% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.45);
+  }
+}
+@keyframes buoy {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -7px;
+  }
+}
+@keyframes shake {
+  0%,
+  70%,
+  100% {
+    transform: rotate(0);
+  }
+  78% {
+    transform: rotate(-15deg);
+  }
+  88% {
+    transform: rotate(14deg);
+  }
+}
+@keyframes heart {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.32);
+  }
+}
+@keyframes draw-score {
+  from {
+    stroke-dasharray: 0 100;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pitch h1,
+  .pitch p,
+  .hero-actions,
+  .section-title,
+  .tour-head,
+  .tour-foot,
+  .atlas .heading,
+  .commandbar,
+  dialog[open]:not(.full) {
+    animation: rise 0.66s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .pitch p {
+    animation-delay: 0.09s;
+  }
+  .hero-actions {
+    animation-delay: 0.16s;
+  }
+  .model {
+    animation: buoy 6.2s ease-in-out infinite;
+  }
+  .floating-3d:after {
+    animation: glow 4.5s ease-out infinite;
+  }
+  .floating-3d svg {
+    animation: shake 4.5s infinite;
+  }
+  .destination {
+    animation: rise 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.18s backwards;
+  }
+  .destination:nth-child(2) {
+    animation-delay: 0.23s;
+  }
+  .destination:nth-child(3) {
+    animation-delay: 0.28s;
+  }
+  .destination:nth-child(4) {
+    animation-delay: 0.33s;
+  }
+  .score circle:last-child {
+    animation: draw-score 0.82s cubic-bezier(0.22, 0.7, 0.25, 1) backwards;
+  }
+  [data-action="favourite"][aria-pressed="true"] svg {
+    animation: heart 0.4s ease;
+  }
+  .viewport canvas {
+    animation: reveal 0.7s both;
+  }
+  .hero-actions button svg,
+  .fly-copy button svg {
+    transition: transform 0.28s;
+  }
+  .hero-actions button:hover svg,
+  .fly-copy button:hover svg {
+    transform: translateX(4px);
+  }
+  .mast nav.open {
+    animation: rise 0.29s ease-out;
+  }
+}
+@media (min-width: 841px) and (max-width: 1060px) {
+  .mast nav {
+    gap: 13px;
+    font-size: 13px;
+  }
+  .mast .utilities {
+    gap: 12px;
+  }
+  .mast .wordmark {
+    font-size: 21px;
+  }
+}
+@media (max-width: 930px) {
+  .studio {
+    height: calc(100svh - 65px);
+  }
+  .tour-foot small,
+  .azimuth {
+    font-size: 12px;
+  }
+  .commands {
+    gap: 10px;
+  }
+  .floating-3d {
+    height: 37px;
+    font-size: 14px;
+    padding-inline: 12px;
+    right: 2%;
+    top: 6%;
+  }
+}
+@media (max-width: 740px) {
+  .studio {
+    height: calc(100svh - 60px);
+  }
+  .tour-head {
+    display: block;
+    top: 4%;
+    left: 6%;
+    right: 6%;
+  }
+  .tour-name {
+    max-width: 100%;
+  }
+  .tour-name span {
+    font-size: 15px;
+    margin-top: 4px;
+  }
+  .tour-links {
+    margin-top: 15px;
+  }
+  .tour-links button:not([data-action="compare"]),
+  .tour-links button[data-action="compare"] {
+    min-height: 38px;
+    height: 38px;
+    min-width: 38px;
+    font-size: 13px;
+  }
+  .tour-links button[data-action="compare"] {
+    padding-inline: 13px;
+    gap: 6px;
+  }
+  .tour-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    bottom: 3.5%;
+  }
+  .tour-foot small {
+    text-align: center;
+  }
+  .dock {
+    padding: 4px;
+  }
+  .azimuth {
+    font-size: 13px;
+  }
+  .flyby {
+    height: 365px;
+    margin-top: 12px;
+    border-radius: 22px;
+  }
+  .fly-copy {
+    top: 26px;
+    left: 7%;
+    transform: none;
+    width: 86%;
+  }
+  .fly-copy h2 {
+    font-size: 33px;
+    margin: 12px 0 19px;
+    max-width: 320px;
+  }
+  .fly-copy span {
+    font-size: 13px;
+  }
+  .fly-copy button {
+    min-height: 39px;
+    font-size: 14px;
+    padding-inline: 16px;
+  }
+  .flyby .viewport {
+    top: 25%;
+    left: -10%;
+    right: -10%;
+  }
+  .flyby .viewport:after {
+    background: linear-gradient(#081425, transparent 58%);
+  }
+  .flyby {
+    background: #081425;
+  }
+  .mast .utilities {
+    gap: 13px;
+  }
+  .mast nav {
+    gap: 0;
+  }
+  .hero-actions button[data-action="random"] {
+    font-size: 14px;
+    gap: 6px;
+  }
+}
+@media (max-width: 540px) {
+  .commandbar .commands {
+    gap: 3px;
+  }
+  .commandbar .commands button {
+    min-width: 26px;
+  }
+  .commandbar .switcher button {
+    padding-inline: 8px;
+  }
+  .floating-3d {
+    right: 1%;
+    top: 5%;
+    height: 34px;
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+  .floating-3d svg {
+    width: 16px;
+  }
+}
+@media (max-width: 385px) {
+  .commandbar .switcher button {
+    padding-inline: 6px;
+  }
+  .mast .utilities {
+    gap: 8px;
+  }
+  .wordmark {
+    font-size: 19px;
+  }
+  .wordmark img {
+    width: 24px;
+  }
+  .hero-actions button[data-action="random"] {
+    font-size: 13px;
+  }
+}
+@media (max-height: 640px) and (min-width: 741px) {
+  .tour-name h1 button {
+    font-size: 32px;
+  }
+  .tour-name span {
+    font-size: 13px;
+  }
+}
+
+.sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.sky svg {
+  position: absolute;
+  left: 22%;
+  top: 13%;
+  width: 4%;
+  fill: #48576a;
+  transform: rotate(-9deg);
+}
+.sky svg:nth-child(2) {
+  left: 29%;
+  top: 9%;
+  width: 2.9%;
+  opacity: 0.68;
+}
+.sky svg:nth-child(3) {
+  left: 32%;
+  top: 16%;
+  width: 2.25%;
+  opacity: 0.54;
+}
+@keyframes glide {
+  0% {
+    translate: -2vw 0;
+  }
+  50% {
+    translate: 2vw -12px;
+  }
+  100% {
+    translate: 5vw 0;
+  }
+}
+@keyframes wings {
+  0%,
+  28%,
+  50%,
+  100% {
+    transform: rotate(-9deg) scaleY(0.95);
+  }
+  14%,
+  39% {
+    transform: rotate(-6deg) scaleY(-0.48);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sky svg {
+    animation:
+      glide 10s ease-in-out infinite alternate,
+      wings 3s ease-in-out infinite;
+  }
+  .sky svg:nth-child(2) {
+    animation-delay:
+      -2s,
+      -1.7s;
+  }
+  .sky svg:nth-child(3) {
+    animation-delay:
+      -1s,
+      -2.5s;
+  }
+}
+.tour-head,
+.tour-foot {
+  text-shadow: 0 1px 5px #071323;
+}
+.studio[data-night="false"] :is(.tour-head, .tour-foot) {
+  text-shadow: 0 1px 6px #fff;
+}
+.tour-head h1 button {
+  text-shadow: inherit;
+}
+@media (max-width: 740px) {
+  .tour-name h1 button {
+    font-size: clamp(26px, 8vw, 36px);
+  }
+  .bookmarks button:not(:first-child) {
+    width: 34px;
+    height: 34px;
+  }
+  .bookmarks .preview {
+    width: 37px;
+    height: 37px;
+  }
+}

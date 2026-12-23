@@ -1,0 +1,330 @@
+extract,city,country,id,name,lat,lon
+Istanbul,İstanbul,TR,kadikoy,Kadıköy,40.98735,29.02735
+Istanbul,İstanbul,TR,galata,Galata,41.02562,28.97414
+Istanbul,İstanbul,TR,besiktas,Beşiktaş,41.04359,29.00674
+Lisbon,Lisboa,PT,alfama,Alfama,38.71168,-9.12995
+Lisbon,Lisboa,PT,bairro-alto,Bairro Alto,38.71323,-9.14445
+Lisbon,Lisboa,PT,estrela,Estrela,38.71352,-9.16041
+Barcelona,Barcelona,ES,gracia,Gràcia,41.40142,2.15653
+Barcelona,Barcelona,ES,poblenou,Poblenou,41.40055,2.20173
+Barcelona,Barcelona,ES,sant-antoni,Sant Antoni,41.37897,2.16127
+Warsaw,Warszawa,PL,praga,Praga Północ,52.25311,21.03643
+Warsaw,Warszawa,PL,mokotow,Stary Mokotów,52.20385,21.01259
+Warsaw,Warszawa,PL,powisle,Powiśle,52.23685,21.02934
+Warsaw,Warszawa,PL,wola,Wola,52.2358,20.9795
+Warsaw,Warszawa,PL,zoliborz,Żoliborz,52.2692,20.9851
+Warsaw,Warszawa,PL,warszawa-centrum,Śródmieście,52.2312,21.013
+Warsaw,Warszawa,PL,ochota,Ochota,52.2188,20.9832
+Berlin,Berlin,DE,kreuzberg,Kreuzberg,52.49911,13.41809
+Berlin,Berlin,DE,neukolln,Neukölln,52.4808,13.43404
+Berlin,Berlin,DE,prenzlauer-berg,Prenzlauer Berg,52.53915,13.41951
+Amsterdam,Amsterdam,NL,de-pijp,De Pijp,52.35436,4.89173
+Amsterdam,Amsterdam,NL,jordaan,Jordaan,52.37425,4.88197
+Amsterdam,Amsterdam,NL,oud-west,Oud-West,52.3653,4.8648
+Copenhagen,København,DK,norrebro,Nørrebro,55.69159,12.55412
+Copenhagen,København,DK,vesterbro,Vesterbro,55.66921,12.548
+Copenhagen,København,DK,osterbro,Østerbro,55.70204,12.5775
+Budapest,Budapest,HU,erzsebetvaros,Erzsébetváros,47.49933,19.0651
+Budapest,Budapest,HU,ujlipotvaros,Újlipótváros,47.51842,19.05285
+Budapest,Budapest,HU,jozsefvaros,Józsefváros,47.48991,19.07421
+Madrid,Madrid,ES,malasana,Malasaña,40.4267,-3.70425
+Madrid,Madrid,ES,lavapies,Lavapiés,40.40874,-3.70012
+Madrid,Madrid,ES,chueca,Chueca,40.42267,-3.69751
+Cracow,Kraków,PL,kazimierz,Kazimierz,50.05159,19.94423
+Cracow,Kraków,PL,stare-miasto,Stare Miasto,50.06162,19.93726
+Cracow,Kraków,PL,podgorze,Podgórze,50.0439,19.95021
+Gdansk,Gdańsk,PL,glowne-miasto,Główne Miasto,54.34842,18.65304
+Gdansk,Gdańsk,PL,wrzeszcz,Wrzeszcz,54.38061,18.6094
+Gdansk,Gdańsk,PL,oliwa,Oliwa,54.40932,18.5633
+Gdansk,Gdynia,PL,gdynia-centre,Śródmieście,54.518,18.5382
+Gdansk,Sopot,PL,sopot,Dolny Sopot,54.4441,18.5652
+Wroclaw,Wrocław,PL,nadodrze,Nadodrze,51.1227,17.03225
+Wroclaw,Wrocław,PL,rynek,Rynek,51.10925,17.0323
+Wroclaw,Wrocław,PL,olbin,Ołbin,51.12006,17.05226
+Poznan,Poznań,PL,jezyce,Jeżyce,52.4116,16.9044
+Poznan,Poznań,PL,lazarz,Łazarz,52.39482,16.90031
+Poznan,Poznań,PL,wilda,Wilda,52.3926,16.92128
+Prag,Praha,CZ,vinohrady,Vinohrady,50.0753,14.4449
+Prag,Praha,CZ,zizkov,Žižkov,50.0849,14.4529
+Prag,Praha,CZ,mala-strana,Malá Strana,50.088,14.4035
+Wien,Wien,AT,neubau,Neubau,48.20375,16.3482
+Wien,Wien,AT,leopoldstadt,Leopoldstadt,48.21812,16.38445
+Wien,Wien,AT,josefstadt,Josefstadt,48.20945,16.34722
+Porto,Porto,PT,cedofeita,Cedofeita,41.15392,-8.61921
+Porto,Porto,PT,bonfim,Bonfim,41.14925,-8.59625
+Porto,Porto,PT,ribeira,Ribeira,41.14113,-8.61308
+Dublin,Dublin,IE,portobello,Portobello,53.33069,-6.26968
+Dublin,Dublin,IE,smithfield,Smithfield,53.34862,-6.2786
+Dublin,Dublin,IE,temple-bar,Temple Bar,53.34555,-6.26422
+Stockholm,Stockholm,SE,sodermalm,Södermalm,59.31458,18.0716
+Stockholm,Stockholm,SE,vasastan,Vasastan,59.34326,18.04879
+Stockholm,Stockholm,SE,ostermalm,Östermalm,59.3373,18.0832
+Helsinki,Helsinki,FI,kallio,Kallio,60.18415,24.94924
+Helsinki,Helsinki,FI,punavuori,Punavuori,60.1615,24.9364
+Helsinki,Helsinki,FI,kruununhaka,Kruununhaka,60.1742,24.957
+Oslo,Oslo,NO,grunerlokka,Grünerløkka,59.9231,10.7583
+Oslo,Oslo,NO,frogner,Frogner,59.9193,10.7077
+Oslo,Oslo,NO,gronland,Grønland,59.91238,10.761
+Paris,Paris,FR,marais,Le Marais,48.85786,2.36098
+Paris,Paris,FR,montmartre,Montmartre,48.88629,2.3411
+Paris,Paris,FR,belleville,Belleville,48.87355,2.3847
+London,London,GB,soho,Soho,51.51376,-0.13374
+London,London,GB,shoreditch,Shoreditch,51.5252,-0.0779
+London,London,GB,camden,Camden Town,51.5392,-0.14241
+NewYork,New York,US,west-village,West Village,40.7351,-74.0038
+NewYork,New York,US,east-village,East Village,40.72648,-73.98177
+NewYork,New York,US,williamsburg,Williamsburg,40.71412,-73.95963
+SanFrancisco,San Francisco,US,mission,Mission District,37.75953,-122.419
+SanFrancisco,San Francisco,US,north-beach,North Beach,37.80056,-122.4101
+SanFrancisco,San Francisco,US,haight,Haight-Ashbury,37.7695,-122.4481
+Toronto,Toronto,CA,kensington,Kensington Market,43.65436,-79.4009
+Toronto,Toronto,CA,yorkville,Yorkville,43.6709,-79.3932
+Toronto,Toronto,CA,annex,The Annex,43.6695,-79.40687
+BuenosAires,Buenos Aires,AR,palermo,Palermo Soho,-34.58862,-58.43049
+BuenosAires,Buenos Aires,AR,san-telmo,San Telmo,-34.62024,-58.37154
+BuenosAires,Buenos Aires,AR,recoleta,Recoleta,-34.59175,-58.39462
+Sydney,Sydney,AU,surry-hills,Surry Hills,-33.8864,151.21391
+Sydney,Sydney,AU,newtown,Newtown,-33.89796,151.17912
+Sydney,Sydney,AU,paddington,Paddington,-33.884,151.2265
+Singapore,Singapore,SG,chinatown,Chinatown,1.28256,103.84418
+Singapore,Singapore,SG,little-india,Little India,1.30783,103.85218
+Singapore,Singapore,SG,tiong-bahru,Tiong Bahru,1.28478,103.83182
+Seoul,Seoul,KR,hongdae,Hongdae,37.55463,126.9237
+Seoul,Seoul,KR,itaewon,Itaewon,37.5347,126.9945
+Seoul,Seoul,KR,insadong,Insa-dong,37.5736,126.9854
+Tokyo,Tokyo,JP,shibuya,Shibuya,35.65951,139.70047
+Tokyo,Tokyo,JP,asakusa,Asakusa,35.7121,139.7959
+Tokyo,Tokyo,JP,shimokitazawa,Shimokitazawa,35.66158,139.66675
+Lodz,Łódź,PL,lodz-centrum,Śródmieście,51.7669,19.4568
+Lodz,Łódź,PL,polessie,Stare Polesie,51.7652,19.4417
+Katowice,Katowice,PL,katowice-centrum,Śródmieście,50.2589,19.0242
+Katowice,Katowice,PL,koszutka,Koszutka,50.2696,19.0201
+Katowice,Chorzów,PL,chorzow,Centrum,50.2973,18.9548
+Katowice,Sosnowiec,PL,sosnowiec,Śródmieście,50.2776,19.1274
+Katowice,Bytom,PL,bytom,Śródmieście,50.348,18.9235
+Szczecin,Szczecin,PL,srodmiescie-polnoc,Śródmieście-Północ,53.4376,14.5497
+Szczecin,Szczecin,PL,szczecin-centrum,Centrum,53.4304,14.5434
+Gliwice,Gliwice,PL,gliwice-centrum,Śródmieście,50.2948,18.6663
+Gliwice,Gliwice,PL,trynek,Trynek,50.2818,18.6645
+Edinburgh,Edinburgh,GB,old-town-edinburgh,Old Town,55.9487,-3.1881
+Edinburgh,Edinburgh,GB,stockbridge,Stockbridge,55.9594,-3.2089
+Manchester,Manchester,GB,northern-quarter,Northern Quarter,53.4832,-2.234
+Manchester,Manchester,GB,ancoats,Ancoats,53.4841,-2.2269
+Glasgow,Glasgow,GB,finnieston,Finnieston,55.8647,-4.2839
+Glasgow,Glasgow,GB,merchant-city,Merchant City,55.8582,-4.2456
+Liverpool,Liverpool,GB,ropewalks,Ropewalks,53.402,-2.98
+Liverpool,Liverpool,GB,georgian-quarter,Georgian Quarter,53.3993,-2.9711
+Hamburg,Hamburg,DE,st-pauli,St. Pauli,53.5507,9.9621
+Hamburg,Hamburg,DE,sternschanze,Sternschanze,53.562,9.9628
+Muenchen,München,DE,maxvorstadt,Maxvorstadt,48.1505,11.5699
+Muenchen,München,DE,glockenbach,Glockenbachviertel,48.1285,11.5696
+Koeln,Köln,DE,ehrenfeld,Ehrenfeld,50.9504,6.9177
+Koeln,Köln,DE,belgisches,Belgisches Viertel,50.9387,6.9321
+Frankfurt,Frankfurt,DE,bockenheim,Bockenheim,50.1201,8.6485
+Frankfurt,Frankfurt,DE,nordend,Nordend,50.1246,8.6903
+Bruessel,Bruxelles,BE,marolles,Les Marolles,50.8364,4.3468
+Bruessel,Bruxelles,BE,saint-gilles,Saint-Gilles,50.8288,4.3449
+Antwerpen,Antwerpen,BE,zuid,Het Zuid,51.2095,4.3958
+Antwerpen,Antwerpen,BE,eilandje,Het Eilandje,51.2299,4.4062
+Rotterdam,Rotterdam,NL,cool,Cool,51.9156,4.4771
+Rotterdam,Rotterdam,NL,kralingen,Kralingen,51.9238,4.5072
+Utrecht,Utrecht,NL,lombok,Lombok,52.0924,5.0976
+Utrecht,Utrecht,NL,binnenstad,Binnenstad,52.0914,5.1191
+Zuerich,Zürich,CH,langstrasse,Langstrasse,47.38,8.528
+Zuerich,Zürich,CH,seefeld,Seefeld,47.3585,8.5533
+Genf,Genève,CH,paquis,Les Pâquis,46.2115,6.1493
+Genf,Genève,CH,eaux-vives,Les Eaux-Vives,46.204,6.1602
+Lyon,Lyon,FR,croix-rousse,La Croix-Rousse,45.7754,4.8307
+Lyon,Lyon,FR,guillotiere,La Guillotière,45.7514,4.8467
+Marseille,Marseille,FR,panier,Le Panier,43.3003,5.3676
+Marseille,Marseille,FR,noailles,Noailles,43.2952,5.3797
+Bordeaux,Bordeaux,FR,chartrons,Les Chartrons,44.8534,-0.5716
+Bordeaux,Bordeaux,FR,saint-michel,Saint-Michel,44.8338,-0.5667
+Turin,Torino,IT,san-salvario,San Salvario,45.0557,7.6801
+Turin,Torino,IT,vanchiglia,Vanchiglia,45.0697,7.7005
+Tallinn,Tallinn,EE,kalamaja,Kalamaja,59.4462,24.7324
+Tallinn,Tallinn,EE,vanalinn,Vanalinn,59.4377,24.7465
+Riga,Rīga,LV,centrs,Centrs,56.9567,24.124
+Riga,Rīga,LV,vecriga,Vecrīga,56.9482,24.1085
+Sofia,Sofia,BG,lozenets,Lozenets,42.678,23.324
+Sofia,Sofia,BG,oborishte,Oborishte,42.6981,23.3437
+Zagreb,Zagreb,HR,donji-grad,Donji grad,45.8101,15.9762
+Zagreb,Zagreb,HR,tresnjevka,Trešnjevka,45.8,15.9505
+Ljubljana,Ljubljana,SI,trnovo,Trnovo,46.0415,14.5026
+Ljubljana,Ljubljana,SI,lj-center,Center,46.0522,14.506
+Chicago,Chicago,US,wicker-park,Wicker Park,41.9097,-87.6764
+Chicago,Chicago,US,lincoln-park,Lincoln Park,41.9222,-87.6468
+LosAngeles,Los Angeles,US,silver-lake,Silver Lake,34.0912,-118.2789
+LosAngeles,Los Angeles,US,venice,Venice,33.9901,-118.4652
+Seattle,Seattle,US,capitol-hill,Capitol Hill,47.6149,-122.3196
+Seattle,Seattle,US,ballard,Ballard,47.6684,-122.3858
+WashingtonDC,Washington,US,dupont,Dupont Circle,38.9095,-77.0435
+WashingtonDC,Washington,US,georgetown,Georgetown,38.9051,-77.0612
+Miami,Miami,US,wynwood,Wynwood,25.8003,-80.1996
+Miami,Miami,US,little-havana,Little Havana,25.7655,-80.2197
+Austin,Austin,US,soco,South Congress,30.2487,-97.75
+Austin,Austin,US,east-austin,East Austin,30.2633,-97.7252
+Philadelphia,Philadelphia,US,rittenhouse,Rittenhouse,39.9497,-75.1717
+Philadelphia,Philadelphia,US,fishtown,Fishtown,39.9718,-75.1338
+Montreal,Montréal,CA,mile-end,Mile End,45.5231,-73.596
+Montreal,Montréal,CA,plateau,Le Plateau,45.5249,-73.5817
+Vancouver,Vancouver,CA,gastown,Gastown,49.2836,-123.1061
+Vancouver,Vancouver,CA,kitsilano,Kitsilano,49.2682,-123.1587
+MexicoCity,Ciudad de México,MX,roma-norte,Roma Norte,19.4195,-99.16
+MexicoCity,Ciudad de México,MX,condesa,Condesa,19.4121,-99.1746
+Bogota,Bogotá,CO,chapinero,Chapinero,4.6455,-74.063
+Bogota,Bogotá,CO,candelaria,La Candelaria,4.5961,-74.0725
+RiodeJaneiro,Rio de Janeiro,BR,ipanema,Ipanema,-22.984,-43.2046
+RiodeJaneiro,Rio de Janeiro,BR,copacabana,Copacabana,-22.9677,-43.1829
+Lima,Lima,PE,miraflores,Miraflores,-12.1213,-77.0298
+Lima,Lima,PE,barranco,Barranco,-12.1472,-77.0217
+Santiago,Santiago,CL,lastarria,Lastarria,-33.438,-70.641
+Santiago,Santiago,CL,providencia,Providencia,-33.4252,-70.6141
+CapeTown,Cape Town,ZA,bo-kaap,Bo-Kaap,-33.9205,18.4145
+CapeTown,Cape Town,ZA,sea-point,Sea Point,-33.9157,18.3893
+Bangkok,Bangkok,TH,silom,Silom,13.7266,100.528
+Bangkok,Bangkok,TH,yaowarat,Yaowarat,13.7407,100.509
+Bombay,Mumbai,IN,bandra,Bandra West,19.0591,72.8316
+Bombay,Mumbai,IN,colaba,Colaba,18.9165,72.827
+NewDelhi,New Delhi,IN,connaught,Connaught Place,28.6329,77.2195
+NewDelhi,New Delhi,IN,karol-bagh,Karol Bagh,28.6515,77.19
+Melbourne,Melbourne,AU,fitzroy,Fitzroy,-37.799,144.9786
+Melbourne,Melbourne,AU,carlton,Carlton,-37.8011,144.9674
+Brisbane,Brisbane,AU,fortitude,Fortitude Valley,-27.4578,153.034
+Brisbane,Brisbane,AU,west-end-brisbane,West End,-27.48,153.011
+Auckland,Auckland,NZ,ponsonby,Ponsonby,-36.855,174.7457
+Auckland,Auckland,NZ,parnell,Parnell,-36.856,174.7812
+Salzburg,Salzburg,AT,altstadt-salzburg,Altstadt,47.7997,13.0431
+Salzburg,Salzburg,AT,schallmoos,Schallmoos,47.8099,13.0566
+Bern,Bern,CH,laenggasse,Länggasse,46.9546,7.4304
+Bern,Bern,CH,breitenrain,Breitenrain,46.9608,7.4563
+Strassburg,Strasbourg,FR,petite-france,Petite France,48.5811,7.741
+Strassburg,Strasbourg,FR,krutenau,Krutenau,48.5794,7.758
+Brno,Brno,CZ,veveri,Veveří,49.2026,16.5972
+Brno,Brno,CZ,stred,Brno-střed,49.1948,16.6072
+Turkey,Ankara,TR,kizilay,Kızılay,39.9208,32.8541
+Turkey,Ankara,TR,kavaklidere,Kavaklıdere,39.9059,32.8613
+Turkey,İzmir,TR,alsancak,Alsancak,38.4362,27.1439
+Turkey,İzmir,TR,karsiyaka,Karşıyaka,38.4578,27.1163
+Turkey,Antalya,TR,kaleici,Kaleiçi,36.8846,30.7051
+Turkey,Antalya,TR,meltem,Meltem,36.887,30.6684
+Turkey,Bursa,TR,heykel,Heykel,40.1832,29.0647
+Turkey,Bursa,TR,altiparmak,Altıparmak,40.1907,29.0519
+Turkey,Eskişehir,TR,odunpazari,Odunpazarı,39.7652,30.5246
+Turkey,Eskişehir,TR,eskibaglar,Eskibağlar,39.7841,30.5091
+Turkey,Konya,TR,mevlana,Mevlana,37.8708,32.5024
+Turkey,Adana,TR,ziya-pasa,Ziyapaşa,36.9971,35.3238
+Turkey,Mersin,TR,palmiye,Palmiye,36.7843,34.6079
+Turkey,Samsun,TR,ciftlik,Çiftlik,41.2894,36.3252
+Turkey,Trabzon,TR,meydan,Meydan,41.0055,39.73
+Turkey,Gaziantep,TR,bey-mahallesi,Bey Mahallesi,37.0616,37.3755
+Turkey,Diyarbakır,TR,sur,Sur,37.9106,40.2364
+Turkey,Edirne,TR,edirne-kaleici,Kaleiçi,41.6756,26.5504
+Turkey,Çanakkale,TR,kemalpasa,Kemalpaşa,40.1479,26.4029
+Turkey,Bodrum,TR,kumbahce,Kumbahçe,37.0317,27.4389
+Turkey,Fethiye,TR,paspatur,Paspatur,36.6217,29.1098
+Turkey,Kayseri,TR,kicikapi,Kiçikapı,38.7167,35.4901
+Turkey,Denizli,TR,bayramyeri,Bayramyeri,37.7859,29.0849
+Turkey,İstanbul,TR,nisantasi,Nişantaşı,41.0512,28.9928
+Turkey,İstanbul,TR,uskudar,Üsküdar,41.0255,29.0154
+Turkey,İstanbul,TR,balat,Balat,41.0316,28.9486
+Turkey,İstanbul,TR,bebek,Bebek,41.0766,29.0435
+Turkey,İstanbul,TR,moda,Moda,40.9784,29.0262
+Turkey,İstanbul,TR,ortakoy,Ortaköy,41.0476,29.0254
+Turkey,İstanbul,TR,cihangir,Cihangir,41.0315,28.9865
+Turkey,Ankara,TR,bahcelievler,Bahçelievler,39.925,32.8238
+Turkey,İzmir,TR,bornova,Bornova,38.466,27.2185
+Turkey,Van,TR,van-cumhuriyet,Cumhuriyet Caddesi,38.5039,43.3752
+Turkey,Erzurum,TR,yakutiye,Yakutiye,39.9054,41.272
+Turkey,Malatya,TR,malatya-merkez,Merkez,38.3495,38.3167
+Turkey,Sivas,TR,sivas-meydan,Kent Meydanı,39.7481,37.0165
+Turkey,Şanlıurfa,TR,balikligol,Balıklıgöl,37.1492,38.7881
+Turkey,Mardin,TR,eski-mardin,Eski Mardin,37.3127,40.7388
+Turkey,Rize,TR,rize-merkez,Merkez,41.0255,40.519
+Turkey,Ordu,TR,altinordu,Altınordu,40.9854,37.8798
+Turkey,Muğla,TR,mentese,Menteşe,37.2166,28.3636
+Turkey,Alanya,TR,alanya-saray,Saray,36.5483,31.9878
+Turkey,Marmaris,TR,tepe,Tepe,36.8534,28.2729
+Turkey,İzmit,TR,izmit-omeraga,Ömerağa,40.7649,29.9296
+Turkey,Balıkesir,TR,balikesir-carsi,Çarşı,39.6482,27.8845
+Turkey,Aydın,TR,efeler,Efeler,37.8467,27.8455
+Turkey,Manisa,TR,sehzadeler,Şehzadeler,38.6145,27.429
+Turkey,Tekirdağ,TR,suleymanpasa,Süleymanpaşa,40.9787,27.5123
+Turkey,Sakarya,TR,adapazari,Adapazarı,40.7772,30.4004
+Turkey,Çeşme,TR,alacati,Alaçatı,38.2824,26.3745
+Turkey,Ayvalık,TR,ayvalik-carsi,Çarşı,39.3184,26.6936
+Turkey,Nevşehir,TR,goreme,Göreme,38.6427,34.8293
+Bristol,Bristol,GB,clifton,Clifton,51.455,-2.62
+Bristol,Bristol,GB,stokes-croft,Stokes Croft,51.4624,-2.5892
+Leeds,Leeds,GB,leeds-centre,City Centre,53.7985,-1.5434
+Leeds,Leeds,GB,headingley,Headingley,53.8202,-1.5778
+Birmingham,Birmingham,GB,digbeth,Digbeth,52.475,-1.885
+Birmingham,Birmingham,GB,jewellery-quarter,Jewellery Quarter,52.487,-1.913
+Cork,Cork,IE,shandon,Shandon,51.903,-8.476
+Cork,Cork,IE,cork-centre,City Centre,51.8971,-8.4702
+Cambridge,Cambridge,GB,cambridge-centre,Market Square,52.2054,0.1193
+Cambridge,Cambridge,GB,mill-road,Mill Road,52.1982,0.1407
+DenHaag,Den Haag,NL,zeehelden,Zeeheldenkwartier,52.0813,4.2918
+DenHaag,Den Haag,NL,den-haag-centre,Centrum,52.077,4.312
+Groningen,Groningen,NL,groningen-centre,Binnenstad,53.2192,6.5661
+Groningen,Groningen,NL,oosterpoort,Oosterpoort,53.2106,6.581
+Gent,Gent,BE,patershol,Patershol,51.0585,3.7226
+Gent,Gent,BE,muide,Muide,51.071,3.7323
+Bruegge,Brugge,BE,brugge-centre,Markt,51.2089,3.224
+Bruegge,Brugge,BE,sint-anna,Sint-Anna,51.2127,3.2353
+Luxemburg,Luxembourg,LU,ville-haute,Ville Haute,49.6116,6.1301
+Luxemburg,Luxembourg,LU,lux-gare,Gare,49.6021,6.1336
+Toulouse,Toulouse,FR,capitole,Capitole,43.6045,1.444
+Toulouse,Toulouse,FR,toulouse-st-cyprien,Saint-Cyprien,43.5977,1.4311
+Montpellier,Montpellier,FR,ecusson,Écusson,43.6109,3.877
+Montpellier,Montpellier,FR,antigone,Antigone,43.608,3.8902
+Palma,Palma,ES,santa-catalina,Santa Catalina,39.571,2.638
+Palma,Palma,ES,palma-centre,La Llotja,39.5687,2.645
+Duesseldorf,Düsseldorf,DE,friedrichstadt,Friedrichstadt,51.213,6.7802
+Duesseldorf,Düsseldorf,DE,dus-altstadt,Altstadt,51.227,6.7729
+Leipzig,Leipzig,DE,leipzig-zentrum,Zentrum,51.3403,12.3749
+Leipzig,Leipzig,DE,plagwitz,Plagwitz,51.3285,12.3326
+Dresden,Dresden,DE,dresden-neustadt,Äußere Neustadt,51.0668,13.7542
+Dresden,Dresden,DE,dresden-altstadt,Altstadt,51.0511,13.739
+Stuttgart,Stuttgart,DE,stuttgart-mitte,Mitte,48.7774,9.1791
+Stuttgart,Stuttgart,DE,stuttgart-west,West,48.7741,9.153
+Basel,Basel,CH,kleinbasel,Kleinbasel,47.5641,7.595
+Basel,Basel,CH,gundeldingen,Gundeldingen,47.5432,7.5924
+Lausanne,Lausanne,CH,flon,Flon,46.521,6.628
+Lausanne,Lausanne,CH,ouchy,Ouchy,46.5087,6.6265
+Innsbruck,Innsbruck,AT,innsbruck-altstadt,Altstadt,47.2688,11.393
+Innsbruck,Innsbruck,AT,wilten,Wilten,47.2572,11.3955
+Graz,Graz,AT,gries,Gries,47.065,15.428
+Graz,Graz,AT,innere-stadt-graz,Innere Stadt,47.071,15.438
+Goeteborg,Göteborg,SE,haga,Haga,57.6986,11.958
+Goeteborg,Göteborg,SE,vasastaden,Vasastaden,57.6965,11.9677
+Malmoe,Malmö,SE,mollan,Möllevången,55.59,13.008
+Malmoe,Malmö,SE,gamla-staden,Gamla Staden,55.6055,13.001
+Aarhus,Aarhus,DK,latinerkvarteret,Latinerkvarteret,56.1596,10.2103
+Aarhus,Aarhus,DK,frederiksbjerg,Frederiksbjerg,56.1445,10.2017
+Trondheim,Trondheim,NO,midtbyen,Midtbyen,63.4312,10.3944
+Trondheim,Trondheim,NO,bakklandet,Bakklandet,63.428,10.404
+Sarajewo,Sarajevo,BA,bascarsija,Baščaršija,43.8594,18.431
+Sarajewo,Sarajevo,BA,marijin-dvor,Marijin Dvor,43.856,18.4076
+Kaunas,Kaunas,LT,kaunas-old,Senamiestis,54.8967,23.89
+Kaunas,Kaunas,LT,kaunas-new,Naujamiestis,54.897,23.915
+Adelaide,Adelaide,AU,adelaide-cbd,City Centre,-34.925,138.6
+Adelaide,Adelaide,AU,north-adelaide,North Adelaide,-34.906,138.596
+Perth,Perth,AU,northbridge,Northbridge,-31.9466,115.857
+Perth,Perth,AU,perth-cbd,City Centre,-31.954,115.86
+Ottawa,Ottawa,CA,byward,ByWard Market,45.428,-75.692
+Ottawa,Ottawa,CA,ottawa-centretown,Centretown,45.414,-75.696
+NewOrleans,New Orleans,US,french-quarter,French Quarter,29.9584,-90.0651
+NewOrleans,New Orleans,US,garden-district,Garden District,29.929,-90.084
+Denver,Denver,US,lodo,LoDo,39.752,-104.998
+Denver,Denver,US,capitol-hill-denver,Capitol Hill,39.732,-104.98
+Portland,Portland,US,pearl-district,Pearl District,45.526,-122.6836
+Portland,Portland,US,portland-downtown,Downtown,45.516,-122.679
+Montevideo,Montevideo,UY,ciudad-vieja,Ciudad Vieja,-34.9072,-56.205
+Montevideo,Montevideo,UY,pocitos,Pocitos,-34.911,-56.15
+Saigon,Ho Chi Minh City,VN,ben-thanh,Bến Thành,10.773,106.695
+Saigon,Ho Chi Minh City,VN,pham-ngu-lao,Phạm Ngũ Lão,10.768,106.691
+Curitiba,Curitiba,BR,curitiba-centro,Centro,-25.431,-49.271
+Curitiba,Curitiba,BR,batel,Batel,-25.444,-49.288
+Cusco,Cusco,PE,cusco-centro,Centro Histórico,-13.517,-71.978
+Cusco,Cusco,PE,san-blas,San Blas,-13.514,-71.973
