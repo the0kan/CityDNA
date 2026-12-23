@@ -1,121 +1,98 @@
-# CityDNA
+<h1 align="center">CityDNA</h1>
 
-Explore 329 neighbourhoods across 162 cities. Pick a place to find its closest match using street patterns, buildings, greenery, food venues and transit.
+<p align="center">
+  <strong>Where else in the world would you find a neighbourhood like yours?</strong><br>
+  Compare the street patterns, buildings and green spaces of 329 neighbourhoods in 162 cities.
+</p>
 
-![CityDNA home with an illustrated model of Galata and a gallery of cities](home.png)
+<p align="center">
+  <a href="https://the0kan.github.io/CityDNA/?lang=en"><strong>Open the live demo ↗</strong></a>
+  · <a href="https://the0kan.github.io/CityDNA/?lang=en#compare">Compare two places</a>
+  · <a href="https://the0kan.github.io/CityDNA/?lang=en#3d/galata">Fly over Istanbul</a>
+  · <a href="GUIDE.md">Field guide</a>
+</p>
 
-**Which neighbourhood in this atlas most resembles Kadıköy?** In this sample, Gràcia comes first. The two circles contain 270 and 275 street junctions, yet their mapped green space covers 5.8% and 0.8% of the area respectively. Change the weights to see which similarities matter to you.
+[![The CityDNA home page with a miniature of Galata and photographs of Barcelona, Tokyo, New York and Paris](docs/screenshots/home.png)](https://the0kan.github.io/CityDNA/?lang=en)
 
-![CityDNA showing the Kadıköy and Gràcia samples, their street plans, six measurements and ranked matches](comparison.png)
+## What does a 91% match look like?
 
-## Open CityDNA
+Start in **Kadıköy, Istanbul**. With equal weights, its closest match in another city is **Gràcia, Barcelona**. Inside the same 600 m radius, Kadıköy has 270 street junctions and Gràcia has 275. Their street plans look quite different. One bends around the waterfront, while the other follows a grid.
 
-Open [index.html](index.html) in a modern browser with the rest of the folder alongside it. No build, API key or local server is required.
+[![Kadıköy in blue and Gràcia in purple, with their six measurements and a ranked list of similar neighbourhoods](docs/screenshots/comparison.png)](https://the0kan.github.io/CityDNA/?lang=en#compare)
 
-**Explore** opens the neighbourhood picker, a gallery of eight cities and three pairs computed with your current metric weights. The arrows below the miniature switch between Galata, Asakusa and Jordaan. Select a model to open a match or a city photograph to browse its neighbourhoods. Open [the atlas](index.html#atlas) to see all 162 cities or [Compare](index.html#compare) to go straight to the maps.
+Green space tells a different story. It covers **5.8%** of the Kadıköy sample and **0.8%** of Gràcia.
 
-**3D tour** streams a continuous aerial view. Start [over the Bosphorus](index.html#3d/galata) or try [Wola](index.html#3d/wola) and [Göreme](index.html#3d/goreme). The Istanbul route visits Galata, Kız Kulesi, the Bosphorus Bridge and Rumeli Hisarı. Select a stop to fly there, or press Play for the route. Other cities orbit the selected neighbourhood. Select the title to search the catalogue or shuffle for another city. Favourites and comparisons stay tied to the selected neighbourhood while you fly.
+**Try it yourself.** [Open Compare](https://the0kan.github.io/CityDNA/?lang=en#compare), choose **Weights**, move **Green space** from 1 to 5 and select **Apply**. The two maps stay in place, but the ranking changes.
 
-Drag to pan and right-drag to rotate and tilt. Use two fingers on a touchscreen. Scroll or pinch to zoom. WASD moves the camera and Q/E turns it. Space toggles playback when the map has focus. Press 0 to return to the start. Manual movement pauses the tour. Reduced motion starts paused.
+| What matters most to you? | Top match for Kadıköy | Similarity |
+| --- | --- | ---: |
+| All six measures equally | Gràcia · Barcelona, Spain | 91.1% |
+| Green space at 5× | Binnenstad · Groningen, Netherlands | 91.9% |
+| Building coverage at 5× | Saint-Michel · Bordeaux, France | 92.1% |
 
-[MapLibre GL JS](https://maplibre.org/) renders [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9) over [Mapzen elevation tiles on AWS](https://registry.opendata.aws/terrain-tiles/) with 1.15× relief. Shorelines and building footprints come from [OpenFreeMap](https://openfreemap.org/), OpenMapTiles and OpenStreetMap contributors. The renderer triangulates nearby roofs with [Earcut](vendor/earcut-LICENSE.txt) and samples their colour from the current aerial frame. Imagery has capture dates and coverage varies. Façades are generated, some heights are estimated and four Istanbul landmarks are modelled by hand. The default aerial view leaves generated façades off. Enable **Building models** in the information panel and zoom in to see them. The two Istanbul bridges remain visible in either mode. The measurements still use the original 600 m radius.
+Each row starts with the other weights set to 1. Select the new top result to see its map, or [open a sample PNG export](docs/screenshots/export.png).
 
-This personal preview requests tiles from external services when the tour or homepage preview is visible. The archive contains no imagery tiles or Google credentials. Review each provider’s usage rights, including the [Esri service terms](https://www.esri.com/en-us/legal/terms/web-site-service), before hosting or distributing a live version.
+## Two ways to see Istanbul in 3D
 
-### Optional Google 3D viewer
-
-Select **Google 3D** in the aerial view to open the neighbourhood in [Google Earth](https://earth.google.com/web/) or use the integrated [Maps JavaScript API 3D viewer](https://developers.google.com/maps/documentation/javascript/3d/overview). Google renders its own satellite scene in a separate frame. The orbit and recenter controls affect that scene. Close the viewer to return to CityDNA.
-
-[Photorealistic coverage](https://developers.google.com/maps/documentation/javascript/3d/coverage) varies within countries. Outside the highlighted areas Google can show imagery over terrain with no scanned buildings. For Türkiye the menu offers street photos and the Earth link instead of requesting the 3D SDK. The country check follows [Google’s coverage table](https://developers.google.com/maps/coverage) and may need updating if coverage changes.
-
-The integrated viewer requires a billing-enabled project with **Maps JavaScript API** enabled. Review [Immersive Maps pricing](https://developers.google.com/maps/billing-and-pricing/pricing) before using it. In the local preview, use a separate browser key restricted to Maps JavaScript API and the exact displayed referrer, such as `http://127.0.0.1:8765/*`. The form keeps it in memory only until reload. Maps Embed API keys for Street View are separate. For an HTTPS deployment, inject a domain-restricted browser key into a `citydna-maps-js-key` meta tag at deployment time. Browser keys are visible to visitors. Never put unrestricted credentials in this project. The Google SDK is only requested when a configured viewer is opened.
-
-**Local model** is available from the information button and opens as a fallback without a connection. [Three.js](vendor/three-LICENSE.txt) renders the bundled 1.52 km sample with illustrative lighting, traffic and heights. Drag to orbit, hold Shift and drag to pan, and use the sun or moon to change the lighting. Devices without WebGL 2 show the local street drawing.
-
-![Local night model of Galata](tour.png)
-
-**Live map** displays two interactive maps. Drag each independently, zoom either to change both scales, or use the crosshair to return to its sample. The coloured circles stay at the measured locations. Panning explores the surrounding area. Pick another neighbourhood to change the score.
-
-**Street walk** opens two independent [Mapillary viewers](https://help.mapillary.com/hc/en-us/articles/115001778705-How-to-embedding-a-Mapillary-capture-into-your-own-app) by default. Google Street View is available with the optional setup below. Use the arrows to move where connected images exist. Drag to look around a panorama. Some cameras capture only the view ahead. Each panel has restart and full-screen controls. Choose a different second neighbourhood to keep your place in the first. You can also open `index.html#walk` directly.
-
-The images are recordings with capture dates and contributor credits in the viewer. Starting photos are near the sample centres. Routes can leave the 600 m circles and the score stays tied to the original samples. The [Google Street View link](https://developers.google.com/maps/documentation/urls/get-started#street-view-action) in each panel opens Google Maps near the sample centre in a new tab. If the embedded viewer is blocked, use the Mapillary or Google Street View link below the photo. Coverage and dates vary by provider. Exports contain the local maps and measurements.
-
-**DNA view** renders the bundled street drawings. It opens automatically if the device is offline, WebGL is unavailable or the tile service fails. For offline use, download and extract the whole project first. Scores, previews and PNG exports always use the local data snapshot. Live street maps load over the network and can show newer features.
-
-Use the language menu to select Turkish, Polish, English, Simplified Chinese, Hindi, Spanish, French, Bengali, Portuguese or Indonesian. CityDNA remembers the selection when local storage is available. Map labels depend on translations in the map tiles.
-
-- Select the first neighbourhood name or open the atlas to pick a reference. The highest-ranked eligible match opens beside it.
-- Select the second neighbourhood name or use the ranked list to inspect another neighbourhood. The list initially covers other cities. Choose **All cities** to include the reference city.
-- In **Weights**, set each metric from 0 to 5. Zero removes it from the score. The current pair stays visible as the ranking changes.
-- Zoom both maps in sync or expand a single map. **Save image** exports the pair, measurements, weights and attribution as a PNG.
-
-## Optional Google Street View
-
-1. Follow [Google’s setup instructions](https://developers.google.com/maps/documentation/embed/get-api-key) to enable **Maps Embed API** on a project with billing enabled. [Embed usage is free](https://developers.google.com/maps/documentation/embed/usage-and-billing). Restrict the browser key to **Maps Embed API** and the website `http://127.0.0.1:8765/*`.
-2. Run `CityDNA.command` on macOS, or run `python3 tools/serve.py` from this folder with Python 3.9 or later. This opens [CityDNA](http://127.0.0.1:8765/) on your computer. Choose [Street walk](http://127.0.0.1:8765/#walk) in the top navigation. Direct file URLs lack the website referrer needed for the restricted key.
-3. Select **Google Street View**, enter the restricted key and apply. The page holds it in memory until reload. Use the sliders beside the provider names to replace it. Stop the local preview with Ctrl+C in its terminal.
-
-The two [Street View embeds](https://developers.google.com/maps/documentation/embed/embedding-map#streetview_mode) request outdoor panoramas within 35 m of points on mapped roads. [The generator](tools/starts.py) selects three separated locations per neighbourhood, favouring through-roads and avoiding mapped building footprints. It aims the camera along each road. **Another street** changes only one side. The selected photograph depends on Google’s coverage and classification. Coverage, dates and navigation vary. Switch back to Mapillary or try the external links if a panorama is unavailable.
-
-For an HTTPS deployment, inject a `meta` element named `citydna-maps-embed-key` into the HTML head during deployment. Its `content` is a separate browser key restricted to your deployed website and Maps Embed API. This enables Google by default. Browser keys are visible to visitors in the iframe URL. Keep real keys out of version control and never use a server credential. Manual key entry is only available on the local preview.
-
-## What the circles measure
-
-This edition covers **329 samples in 162 cities across 45 countries**. Use the atlas country filter and search together to narrow the results. Türkiye includes 39 cities and Poland includes 14. New locations include Mardin, Sopot, Gdynia, Sarajevo, Cusco, Ottawa and Ho Chi Minh City. Other sample cities include İstanbul, London, Paris, Barcelona, Tokyo, Seoul, Singapore, New York, Toronto, Buenos Aires and Sydney.
-
-The [centre coordinates](tools/places.csv) define a 600 m disk (roughly 1.13 km²) in a local azimuthal equidistant projection. The sample includes water. Moving the centre or changing the catalogue can change the ranking.
-
-| Metric | Measurement |
+| [Fly over the Bosphorus ↗](https://the0kan.github.io/CityDNA/?lang=en#3d/galata) | [Explore Galata after dark ↗](GUIDE.md#local-model) |
 | --- | --- |
-| Street density | Kilometres of selected street centre lines within the disk per km². Includes pedestrian streets and motorways. Excludes service roads, paths and area features. |
-| Junctions | Distinct OpenStreetMap nodes inside the disk with at least three neighbouring node IDs on those ways. |
-| Building coverage | Share of the disk covered by the union of closed building ways. |
-| Green space | Share covered by mapped parks, gardens, grass, recreation grounds, forests, woods and grassland. |
-| Food & drink | Mapped cafés, restaurants, fast food, bars, pubs and ice cream venues. |
-| Stops & stations | Mapped bus stops, platforms, tram stops, rail stations and halts. |
+| [![Aerial tour over the Bosphorus Bridge with the four route stops](docs/screenshots/aerial.png)](docs/screenshots/aerial.png) | [![Local 3D model of Galata with illuminated roads and traffic](docs/screenshots/tour.png)](docs/screenshots/tour.png) |
+| Press **Play** to follow the four stops. Drag to leave the route, then press **0** to return. | Open **ⓘ → Local model** to orbit the buildings and switch between day and night. Heights and traffic are illustrative. |
 
-The last two metrics count tagged objects. Closed ways use their centroid and open ways use their first node. Multiple platforms can represent one station. Mapping completeness varies between cities. The extractor reads nodes and ways, skips relation-only geometry and prefilters most ways by their first node, so large polygons and long ways may be missing. The drawings simplify geometry after measurement.
+The aerial view combines satellite imagery with terrain. The local model builds the scene from the same street and building outlines used in the comparison. Try the hills of [Göreme](https://the0kan.github.io/CityDNA/?lang=en#3d/goreme) or the streets of [Wola, Warsaw](https://the0kan.github.io/CityDNA/?lang=en#3d/wola).
 
-### Scoring
+## From the atlas to the street
 
-The model computes a weighted root mean square distance using the full catalogue range of each metric. For metric *i*, the gap is the absolute difference divided by the observed maximum minus minimum.
+<p align="center">
+  <a href="https://the0kan.github.io/CityDNA/?lang=en#atlas"><img src="docs/screenshots/phone-atlas.png" width="31%" alt="Mobile atlas showing three neighbourhoods in Tokyo"></a>
+  <a href="https://the0kan.github.io/CityDNA/?lang=en#compare"><img src="docs/screenshots/phone-compare.png" width="31%" alt="Stacked neighbourhood maps in DNA view on a phone"></a>
+  <a href="docs/screenshots/phone-chart.png"><img src="docs/screenshots/phone-chart.png" width="31%" alt="Mobile radar chart comparing streets, junctions, buildings, greenery, dining and transit"></a>
+</p>
+
+- **[Atlas](https://the0kan.github.io/CityDNA/?lang=en#atlas)** covers 45 countries. Search by city or neighbourhood, filter by country and save favourites on your device.
+- **[Compare](https://the0kan.github.io/CityDNA/?lang=en#compare)** keeps the two live maps at matching scales. Switch to **DNA view** for the measured street plans or **Radar chart** for a six-axis profile.
+- **[Street walk](https://the0kan.github.io/CityDNA/?lang=en#walk)** opens side-by-side photo viewers. The demo has Mapillary starting images for 90 neighbourhoods and external Street View links. Photo dates and availability vary.
+
+The interface supports English, Turkish, Polish, Spanish, French, Portuguese, Simplified Chinese, Hindi, Bengali and Indonesian.
+
+## How the score works
+
+Each sample covers approximately **1.13 km²**. The catalogue records street length per km², junction count, building coverage, green space, food and drink venues, and transit stops. Panning a map leaves the measurement circle in place.
+
+For each measure, CityDNA divides the difference between the two places by the full catalogue range. A weight of zero excludes that measure.
 
 ```text
-similarity = 100 × (1 − sqrt(sum(weight × gap²) / sum(weight)))
+similarity = 100 × (1 − √(Σ(weight × gap²) / Σ(weight)))
 ```
 
-All six weights start at 1. Constant columns are skipped. The list sorts by the unrounded score. Filtering cities preserves the reference ranges. The radar shows each measurement divided by its catalogue maximum, with zero at the centre. The score describes similarity on these six mapped features. Street density and junctions are correlated, and neither captures the experience of walking a route.
+A score of 100 means the selected measurements agree. Two places can still have different street layouts, cultures and daily rhythms. OpenStreetMap coverage also varies by city. See the [measurement rules and limitations](GUIDE.md#what-the-circles-measure).
 
-## Tests
+## Run locally
 
-Run `node --test` from the project directory with Node.js 22 or later. No package installation, network access or API keys are needed. The tests check scores across every neighbourhood pair, catalogue measurements, local drawing files, street starting points, translation keys and map loading after a failed download.
+[![CityDNA checks](https://github.com/the0kan/CityDNA/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/the0kan/CityDNA/actions/workflows/checks.yml)
 
-## Rebuild or extend the catalogue
-
-The bundled [catalogue](data/catalog.js) uses BBBike city extracts and the Geofabrik Türkiye extract. Snapshot dates are 2026-12-05 and 2026-12-12. The interface displays each pair’s dates. Each map is a local script containing metre-based paths for the canvas renderer. Python is only needed to regenerate these files.
-
-From the project directory, with Python 3.13 and at least 25 GB of free disk space, run
+[Download the ZIP](https://github.com/the0kan/CityDNA/archive/refs/heads/main.zip), extract it and open `index.html`. The bundled drawings, rankings and local 3D models work offline. For a local web server, run the following commands with Python 3.9 or later.
 
 ```sh
-python3.13 -m venv .venv
-.venv/bin/python -m pip install -r tools/requirements.txt
-.venv/bin/python tools/extract.py .cache
-.venv/bin/python tools/build.py .cache
-node --test
+git clone https://github.com/the0kan/CityDNA.git
+cd CityDNA
+python3 tools/serve.py
 ```
 
-Add a row to [places.csv](tools/places.csv) with a unique lowercase, URL-safe slug and an extract name from the [BBBike directory](https://download.bbbike.org/osm/bbbike/). Keep cities grouped. Run both Python commands again. The extractor reuses local PBFs. Use an empty cache folder to download a new snapshot. Upstream files change over time, so measurements from a fresh download can differ.
+[Open the local preview in English](http://127.0.0.1:8765/?lang=en). No build step or API key is required. The optional [Google 3D](GUIDE.md#optional-google-3d-viewer) and [Street View](GUIDE.md#optional-google-street-view) integrations use separate browser keys.
+
+### Inside the project
+
+| Component | Implementation |
+| --- | --- |
+| [Data pipeline](GUIDE.md#rebuild-or-extend-the-catalogue) | Python, pyosmium, Shapely and pyproj turn OpenStreetMap extracts into measurements and vector drawings. |
+| [Matching](model.js) | JavaScript ranks the catalogue in the browser as you change the weights. |
+| [Maps](maps.js) and [exports](export.js) | Canvas 2D draws the saved geometry. MapLibre GL JS renders the [interactive maps](live.js). |
+| [Aerial tour](aerial.js) and [local model](city-model.js) | MapLibre renders terrain and imagery. Three.js renders the local geometry with WebGL 2. |
+| [Tests and deployment](.github/workflows/checks.yml) | Run `node --test` with Node.js 22 or later. GitHub Actions checks every push and publishes passing changes from `main` to GitHub Pages. |
 
 ## Data and credits
 
-The geographic database and derived map data in `data/` are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Extracts provided by [BBBike](https://download.bbbike.org/osm/bbbike/) and [Geofabrik](https://download.geofabrik.de/europe/turkey.html).
+Geographic data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Extracts by BBBike and Geofabrik. Live maps use OpenFreeMap and OpenMapTiles. Aerial imagery by Esri and its contributors, with Mapzen terrain on AWS.
 
-Live maps use [MapLibre GL JS](vendor/maplibre-LICENSE.txt) and the [OpenFreeMap](https://openfreemap.org/) Positron style with [OpenMapTiles](https://openmaptiles.org/) and [OpenStreetMap](https://www.openstreetmap.org/copyright) data. Opening Live map requests styles, map tiles and fonts from OpenFreeMap.
-
-Street walk uses Google Street View with a configured browser key. Mapillary has saved starting images for 90 neighbourhoods. Other locations link to the public Mapillary map and Google Street View directly. The project stores [starting image IDs](data/streets.js). To update a route, choose an image in Mapillary, open Share, and copy the image key from the embed code into the entry for that neighbourhood. Store the key as a string.
-
-[Lucide icons](lucide-LICENSE.txt) · [DM Sans](fonts/dm-sans-LICENSE.txt) · [IBM Plex Mono](fonts/ibm-plex-mono-LICENSE.txt) · [Barlow Condensed](fonts/barlow-condensed-LICENSE.txt)
-
-The three architectural miniatures are AI-generated illustrations. The map drawings and scores use the geographic data above. City gallery photographs from [Unsplash](https://unsplash.com/license) are bundled locally.
-
-[Paris](https://images.unsplash.com/photo-1502602898657-3e91760cbb34) · [Tokyo](https://images.unsplash.com/photo-1540959733332-eab4deabeeaf) · [New York](https://images.unsplash.com/photo-1485871981521-5b1fd3805eee) · [London](https://images.unsplash.com/photo-1513635269975-59663e0ac1ad) · [Barcelona](https://images.unsplash.com/photo-1583422409516-2895a77efded) · [Amsterdam](https://images.unsplash.com/photo-1534351590666-13e3e96b5017) · [Porto](https://images.unsplash.com/photo-1555881400-74d7acaacd8b) · [Istanbul](https://images.unsplash.com/photo-1524231757912-21f4fe3a7200)
+City photographs come from Unsplash. The three homepage miniatures are AI-generated illustrations. [Full credits, photo sources and licences](GUIDE.md#data-and-credits).
